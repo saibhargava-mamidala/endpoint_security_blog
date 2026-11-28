@@ -1,0 +1,9 @@
+---
+layout: default
+title: "Endpoint Series: Microsoft Defender XDR"
+permalink: /endpoint-series/
+---
+<h1 class="pagetitle">Endpoint Series: Microsoft Defender XDR</h1>
+<p class="section-intro">A hands-on, part-by-part series on deploying and operating the Microsoft Defender XDR stack, from architecture and endpoint migration to vulnerability management. Start at the top and work down.</p>
+{% assign defender_posts = site.posts | where: "series", "defender" | sort: "part" %}
+{% for p in defender_posts %}{% include post-card.html p=p %}{% endfor %}

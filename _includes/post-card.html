@@ -1,0 +1,8 @@
+<article class="item{% if include.p.image %} has-thumb{% endif %}">
+  {% if include.p.image %}<a href="{{ include.p.url | relative_url }}" tabindex="-1" aria-hidden="true"><img class="thumb" src="{{ include.p.image | relative_url }}" alt=""></a>{% endif %}
+  <div class="body">
+    <h2><a href="{{ include.p.url | relative_url }}">{{ include.p.title }}</a></h2>
+    <div class="meta">{{ include.p.date | date: "%B %-d, %Y" }}</div>
+    <p>{{ include.p.excerpt | strip_html | truncatewords: 35 }}</p>
+  </div>
+</article>

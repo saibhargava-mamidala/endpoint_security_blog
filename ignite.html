@@ -1,0 +1,9 @@
+---
+layout: default
+title: "Ignite Security Portfolio Updates"
+permalink: /ignite/
+---
+<h1 class="pagetitle">Ignite Security Portfolio Updates</h1>
+<p class="section-intro">What Microsoft announced across its security portfolio at each Ignite, what's GA versus preview, and what to do about it.</p>
+{% assign ignite_posts = site.posts | where: "series", "ignite" %}
+{% for p in ignite_posts %}{% include post-card.html p=p %}{% endfor %}
