@@ -1,7 +1,7 @@
 ---
 title: "Hardening Defender for Office 365: A Practical Rollout Order from Email Authentication to Attack Simulation"
 tags: [Defender-for-Office-365, Email-Security, Phishing, Exchange-Online, Infrastructure]
-series: Defender
+series: defender
 part: 3
 image: /assets/img/social-part3.png
 ---
